@@ -1,3 +1,4 @@
+[
   {
     "id": "xxxclub",
     "name": "XXXClub",
@@ -9,9 +10,10 @@
     ],
     "filename": "src/providers/xxxclub.js",
     "enabled": true,
-    "logo": "https://xxxclub.to",
+    "logo": "https://xxxclub.to/favicon.ico",
     "contentLanguage": [
       "en"
     ],
     "supportsExternalPlayer": true
   }
+]
