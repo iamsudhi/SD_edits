@@ -1,0 +1,19 @@
+{
+  "name": "SD_Edits's Providers",
+  "version": "1.0.0",
+  "scrapers": [
+    {
+      "id": "xxxclub",
+      "name": "xxxclub",
+      "description": "xxxclub provider for Nuvio.",
+      "version": "1.0.0",
+      "author": "User",
+      "supportedTypes": ["movie"],
+      "filename": "src/providers/xxxclub.js",
+      "enabled": true,
+      "logo": "https://xxxclub.to",
+      "contentLanguage": ["en"],
+      "supportsExternalPlayer": true
+    }
+  ]
+}
