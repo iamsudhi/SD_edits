@@ -1,0 +1,17 @@
+  {
+    "id": "xxxclub",
+    "name": "XXXClub",
+    "description": "XXXClub provider for Nuvio",
+    "version": "1.0.0",
+    "author": "User",
+    "supportedTypes": [
+      "movie"
+    ],
+    "filename": "src/providers/xxxclub.js",
+    "enabled": true,
+    "logo": "https://xxxclub.to",
+    "contentLanguage": [
+      "en"
+    ],
+    "supportsExternalPlayer": true
+  }
